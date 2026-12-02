@@ -71,5 +71,5 @@ Real SRS rotation and wall kicks, a 7-bag randomizer, T-spins, combos and Perfec
 ## 📫 Contact
 - demianblogan@gmail.com
 - [LinkedIn](https://www.linkedin.com/in/demianblogan)
-- [YouTube](https://www.youtube.com/@BloganProgrammer)
+- [YouTube](https://www.youtube.com/@BloganProgramming)
 - [Facebook](https://www.facebook.com/demianblogan)
